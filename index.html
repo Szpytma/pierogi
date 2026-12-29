@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pl"><head><meta charset="utf-8">
 <title>Pierogi Zosi</title>
-<meta name="claude:search" content="Minigra zręcznościowa po polsku: jedna z siedmiu włóczkowych postaci (Zosia, Iga, Bożenka, Gosia, Kasia, Jacek, Paweł) robi pierogi na czas. Gracz wałkuje ciasto, wykrawa kółka szklanką, nakłada farsz, skleja brzegi i wyławia pierogi z garnka. Przeszkadzają kot złodziej, kichanie mąką, klejące się ciasto i kipiący garnek, a tempo rośnie. Cały świat gry jest zrobiony na drutach: dzianinowa kuchnia zimą, lalki z włóczki. Pierogi making game, cooking arcade game for kids.">
+<meta name="claude:search" content="Minigra zręcznościowa po polsku: jedna z ośmiu włóczkowych postaci (Zosia, Iga, Martyna, Bożenka, Gosia, Kasia, Jacek, Paweł) robi pierogi na czas. Gracz wałkuje ciasto, wykrawa kółka szklanką, nakłada farsz, skleja brzegi i wyławia pierogi z garnka. Przeszkadzają kot złodziej, kichanie mąką, klejące się ciasto i kipiący garnek, a tempo rośnie. Cały świat gry jest zrobiony na drutach: dzianinowa kuchnia zimą, lalki z włóczki. Pierogi making game, cooking arcade game for kids.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap">
 <style>
@@ -112,6 +112,11 @@ const WHO=[
  body:q=>{},
  deco:g=>{const cab=(x,a,w)=>{for(const f of[0,Math.PI]){let d='';for(let y=202;y<=264;y+=2)d+=(d?'L':'M')+(x+Math.sin(y/(a*1.5)+f)*a)+' '+y;yarn(g,d,w,f?'#a9c8f0':'#9dbfec')}};cab(200,5.5,5.5);cab(178,3,3.6);cab(222,3,3.6)},
  top:g=>{const cs=['#a67c4c','#bd9462','#96703f'];ys(g,[[208,55],[164,48],[142,76],[143,110]],[[209,60],[192,74],[170,84],[151,106]],9,6.6,cs);ys(g,[[207,55],[242,50],[258,76],[257,110]],[[208,60],[220,72],[236,84],[249,106]],7,6.6,cs)}},
+{n:'Martyna',g:'Martyny',c:'#2c3654',kid:1,brow:1,wd:61,sl:.88,br:'#a07c4a',
+ back:g=>both(g,[[[188,62],[136,66],[136,150],[128,232]],[[200,62],[172,100],[166,160],[170,236]]],9,6.5,['#d9b266','#e6c47c','#c89f52'],3),
+ body:q=>{},
+ deco:g=>{yarn(g,'M160 190Q178 210 200 212Q222 210 240 190',8,'#3d4a70');g.save();g.translate(0,-9);P(g,'M178 239Q178 231 187 230L192 223H207L214 230Q223 231 223 239Z','#d8323c','#7c1820',1.6);P(g,'M194 225.500H200V230H190ZM202.500 225.500H206L210 230H202.500Z','#cfe4f5');yarn(g,'M181 234H220',1.8,'#ffd36b');for(const x of[188,213]){el(g,x,239,5,5,'#1c1a22');el(g,x,239,2.2,2.2,'#e9e2d2')}g.restore()},
+ top:g=>{const cs=['#e9c97f','#f3da9c','#dcb768'];both(g,[[[200,55],[146,46],[136,112],[126,226]],[[200,58],[176,66],[154,96],[155,222]]],9,6.8,cs,3)}},
 {n:'Bożenka',g:'Bożenki',c:'#3a3644',wd:68,sl:.62,br:'#c9c4bd',age:1,glass:1,
  back:g=>{},body:q=>{},
  deco:g=>{for(let i=0;i<5;i++){const a=i*1.257-1.57;yarn(g,ring(228+Math.cos(a)*7.5,220+Math.sin(a)*7.5,3.6),4.4,'#c8557a')}yarn(g,ring(228,220,2),3.6,'#f0a0b8');yarn(g,'M218 228q-6 2-9 8M219 231q3 4 1 8',3,'#5e9a62')},
